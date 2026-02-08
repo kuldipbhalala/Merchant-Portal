@@ -50,7 +50,7 @@ Million Delivery is a web-based dashboard application designed to streamline log
 
 1. Clone the repository
 ```bash
-git clone https://github.com/yourusername/million-delivery.git
+git clone https://github.com/kuldipbhalala/Merchant-Portal.git
 cd million-delivery
 ```
 
@@ -61,12 +61,12 @@ npm install
 
 3. Start the development server
 ```bash
-npm start
+npm run dev
 ```
 
 4. Open your browser and navigate to
 ```
-http://localhost:3000
+http://localhost:5173/
 ```
 
 ## Technologies Used
@@ -136,7 +136,7 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 Alex Morgan - alexmorgan@million.co
 
-Project Link: [https://github.com/yourusername/million-delivery](https://github.com/yourusername/million-delivery)
+Project Link: [merchant-portal-eta.vercel.app](https://github.com/kuldipbhalala/Merchant-Portal.git)
 
 ## Acknowledgments
 
